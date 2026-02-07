@@ -1,0 +1,22 @@
+{
+  "folders": [
+    {
+      "path": "."
+    }
+  ],
+  "settings": {
+    // === Go Settings ===
+    "go.formatTool": "goimports",
+    "go.lintTool": "golangci-lint",
+    "go.useLanguageServer": true,
+    "go.vetOnSave": "workspace",
+    "go.testOnSave": true,
+    "go.coverOnSave": true,
+    "go.docsTool": "gogetdoc",
+    "editor.formatOnSave": true,
+    "go.debugTool": "dlv",
+    "files.exclude": {
+      "**/vendor": true
+    }
+  }
+}
